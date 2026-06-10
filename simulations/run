@@ -1,0 +1,4 @@
+#!/bin/sh
+cd `dirname $0`
+../src/_1000nodesdemo -n .:../src $*
+# for shared lib, use: opp_run -l ../src/_1000nodesdemo -n .:../src $*
